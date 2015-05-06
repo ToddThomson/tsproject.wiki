@@ -4,7 +4,7 @@
 ## Why TsProject?
 Today's javascript developers need the ability to package and organize production code using modules (AMD, Common JS for ES5). Developers using Typescript, who want to use ES6 features transpiled to ES5 are faced with a problem - each external modules is compiled to an individual javascript file.
 
-TsProject solves this problem by supporting bundling of Typescript external modules.
+TsProject solves this problem by supporting bundling of Typescript external modules done at compilation time.
 
 ## How does TsProject Bundling Work?
 TsProject uses the Typescript tsconfig.json project configuration file to add a "bundles" property. The "bundles" property may contain a list of named bundles. Each bundle provides a list source files and may optionally specify bundle configuration settings.
