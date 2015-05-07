@@ -41,7 +41,7 @@ The following is a sample tsconfig.json showing the "bundles" property:
 ## Bundles Schema
 
 ```
-"Bundles"": {
+"Bundles": {
       "type": "object",
       "description": "Instructs the TsProject bundle compiler how to compile .ts files into bundles",
       "properties": {
