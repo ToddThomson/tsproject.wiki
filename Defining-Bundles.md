@@ -43,10 +43,34 @@ The following is a sample tsconfig.json showing the "bundles" property:
 ```
 "Bundles": {
       "type": "object",
-      "description": "Instructs the TsProject bundle compiler how to compile .ts files into bundles",
-      "properties": {
-        "charset": {
-          "type": "string"
-        },
+      "description": "A list of named bundles",
+      "items": {
+        "type": "object",
+        "description": "The bundle files and configuration settings",
+        "properties": {
+            "files": {
+              "type": "array",
+              "items": {
+                "description": "Typescript files to include in the bundle",
+                "type": "string"
+              },
+              "required": [
+                "0"
+              ]
+            },
+            "config": {
+              "type": "object",
+              "properties": {
+                "outDir": {
+                  "Description": "Relative directory to output bundle"
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "required": [
+            "files"
+          ]
+        }
 
 ```
