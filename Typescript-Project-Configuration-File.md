@@ -38,16 +38,3 @@ TsProject extends the tsconfig.json configuration file to by adding a "bundles" 
     }
 }
 ```
-
-## Details
-
-```
-"Bundles"": {
-      "type": "object",
-      "description": "Instructs the TsProject bundle compiler how to compile .ts files into bundles",
-      "properties": {
-        "charset": {
-          "type": "string"
-        },
-
-```
