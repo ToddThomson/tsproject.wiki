@@ -1,7 +1,16 @@
 # Defining Bundles
-TsProject supports a "bundles" property within the tsconfig.json project file. The "bundles" property may contain a list of named bundles. Each bundle must provide an array of source files and may optionally specify bundle configuration settings. 
-The Typescript source file and its dependencies are packaged as a single Typescript file and output with the bundle name. The Typescript bundle is compiled to a single js javascript file and a single d.ts declaration file.
+TsProject supports a "bundles" property within the tsconfig.json project file. The "bundles" property may contain a list of named bundles. Each bundle must provide an array of source files and may optionally specify bundle configuration settings.
 
+The Typescript source files and their dependencies are packaged as a single Typescript file and output with the bundle name. The Typescript bundle is compiled to a single js javascript file and a single d.ts declaration file.
+
+## Bundle Files
+An array of Typescript source files which may include glob patterns.
+
+## Bundle Config
+The bundle config object currently supports:
+"outDir": Relative directory to output bundle
+
+## Sample Typescript Project Config File
 The following is a sample tsconfig.json showing the "bundles" property:
 
 ```
@@ -51,7 +60,7 @@ The following is a sample tsconfig.json showing the "bundles" property:
             "files": {
               "type": "array",
               "items": {
-                "description": "Typescript files to include in the bundle",
+                "description": "Typescript files to include in the bundle (supports glob patterns)",
                 "type": "string"
               },
               "required": [
