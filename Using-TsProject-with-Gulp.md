@@ -19,12 +19,19 @@ var tsproject = require( 'tsproject' );
 var gulp = require( 'gulp' );
 gulp.task( 'build', function() {
 
-    // path to directory of tsconfig.json provided..
+    // path to directory of tsconfig.json provided
     tsproject.src( './src/project' )
         .pipe(gulp.dest('./build'));
     
-    // path to named configuration file provided..
-    return tsproject.src( './src/project_a/myconfig.json', { logLevel: 1 } )
+    // path to named configuration file provided and optional settings added
+    return tsproject.src( './src/project_a/myconfig.json',
+               {
+                   logLevel: 1,
+                   compilerOptions: {
+                       "target": "es5",
+                       "module": "commonjs"
+                   }
+               } )
         .pipe( gulp.dest( './mybuild' ) );
 
 });
