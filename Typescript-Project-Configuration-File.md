@@ -4,6 +4,8 @@ Starting with Typescript 1.5, the tsconfig.json file specifies the root files an
 
 TsProject extends the tsconfig.json configuration file to by adding a "bundles" property which specifies how to bundle external module source files into single components.
 
+TsProject also allows for file glob pattern matching for "files".
+
 ## Example
 
 ```
@@ -17,6 +19,7 @@ TsProject extends the tsconfig.json configuration file to by adding a "bundles" 
     },
 
     "files": [
+        "../component/*.ts",
         "index.ts",
         "page.ts",
         "common.ts",
