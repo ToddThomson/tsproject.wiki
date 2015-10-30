@@ -11,11 +11,11 @@ Where:
 
 **setting** is an object that can specify:
 
-_logLevel_: a number [0..4] default 0. The setting the verbosity of the output.
+_logLevel_: a number [0..4] default 0. For setting the verbosity of the output.
 
 _compilerOptions_: an object that may be used to override project compilation options.
 
-_convertFiles_: boolean default false. Allows file glob pattern matches to be written to the "files" property of the project file. 
+_convertFiles_: boolean default false. Allows file glob pattern matches to be expanded and written to the "files" property of the project file. 
 
 # Usage
 TsProject on github contains a [sample](https://github.com/ToddThomson/tsproject/tree/master/sample) to help you get started.
