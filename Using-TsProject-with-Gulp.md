@@ -9,9 +9,12 @@ Where:
 
 **projectConfigPath** is a relative path to a named Typescript project file.
 
-**setting can be:
+**setting** can be:
+
 logLevel: a number [0..4] default 0. The setting the verbosity of the output.
+
 compilerOptions: an object that may be used to override project compilation options.
+
 convertFiles: boolean default false. Allows file glob pattern matches to be written to the "files" property of the project file. 
 
 # Usage
