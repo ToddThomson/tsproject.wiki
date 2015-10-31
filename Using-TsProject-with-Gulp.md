@@ -5,8 +5,6 @@
 ```
 Where:
 
-
-```
 **projectConfigPath** is a relative directory path to the default Typescript project file named "tsconfig.json".
 
 **projectConfigPath** is a relative path to a named Typescript project file.
@@ -18,7 +16,7 @@ Where:
    _compilerOptions_: an object that may be used to override project compilation options.
 
    _convertFiles_: boolean default false. Allows file glob pattern matches to be expanded and written to    the "files" property of the project file. 
-```
+
 # Usage
 TsProject on github contains a [sample](https://github.com/ToddThomson/tsproject/tree/master/sample) to help you get started.
 
