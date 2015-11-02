@@ -2,7 +2,7 @@
 
 The next release of TsProject will focus on new features and fixes to reported issues. The main features to be added are:
 
-* Support Typescript 1.7.x
+* Support for Typescript 1.7.x
 * Incremental compilation by supporting the tsconfig.json "watch" compiler option
 
 ## New Features
