@@ -8,7 +8,10 @@ An array of Typescript source files which may include glob patterns.
 
 ## Bundle Config
 The bundle config object currently supports:
+
 "outDir": Relative directory to output bundle
+"declaration": Controls the output of the bundle declaration d.ts file
+"sourceMap": Controls the output of the bundle source map js.map file 
 
 ## Sample Typescript Project Config File
 The following is a sample tsconfig.json showing the "bundles" property:
@@ -27,6 +30,7 @@ The following is a sample tsconfig.json showing the "bundles" property:
         "index.ts",
         "page.ts",
         "common.ts",
+        "plugin.ts"
     ],
     
     "bundles": {
@@ -38,7 +42,8 @@ The following is a sample tsconfig.json showing the "bundles" property:
                 "page.ts",
                 "plugin.ts"
             ],
-            "config": { 
+            "config": {
+                "declaration": true, 
                 "outDir": "./bundles"  
             }
         }
