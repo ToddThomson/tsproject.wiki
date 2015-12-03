@@ -79,6 +79,14 @@ The following is a sample tsconfig.json showing the "bundles" property:
                   "Description": "Relative directory to output bundle"
                   "type": "string"
                 }
+                "sourceMap": {
+                  "Description": "Controls the output of the bundle source map (js.map) file"
+                  "type": "boolean"
+                }
+                "declaration": {
+                  "Description": "Controls the output of the bundle definition (d.ts) file"
+                  "type": "boolean"
+                }
               }
             }
           },
