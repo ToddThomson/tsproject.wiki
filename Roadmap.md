@@ -1,4 +1,10 @@
-## TsProject Release 1.1.0
+## TsProject Release 1.2.0
+
+The next release of TsProject will focus on new features and fixes to reported issues. The main features to be added are:
+
+* Support for Typescript 1.8.x
+
+## TsProject Release 1.1.0 (Current)
 
 The next release of TsProject will focus on new features and fixes to reported issues. The main features to be added are:
 
