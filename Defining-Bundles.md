@@ -10,9 +10,7 @@ An array of Typescript source files which may include glob patterns.
 The bundle config object currently supports:
 
 * "outDir": Relative directory to output bundle
-
 * "declaration": Controls the output of the bundle declaration d.ts file
-
 * "sourceMap": Controls the output of the bundle source map js.map file 
 
 ## Sample Typescript Project Config File
