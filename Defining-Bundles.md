@@ -9,11 +9,11 @@ An array of Typescript source files which may include glob patterns.
 ## Bundle Config
 The bundle config object currently supports:
 
-"outDir": Relative directory to output bundle
+* "outDir": Relative directory to output bundle
 
-"declaration": Controls the output of the bundle declaration d.ts file
+* "declaration": Controls the output of the bundle declaration d.ts file
 
-"sourceMap": Controls the output of the bundle source map js.map file 
+* "sourceMap": Controls the output of the bundle source map js.map file 
 
 ## Sample Typescript Project Config File
 The following is a sample tsconfig.json showing the "bundles" property:
