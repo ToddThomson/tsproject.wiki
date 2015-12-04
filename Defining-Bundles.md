@@ -7,11 +7,12 @@ The Typescript source files and their dependencies are packaged as a single Type
 An array of Typescript source files which may include glob patterns.
 
 ## Bundle Config
-The bundle config object currently supports:
+The bundle config object is used to override the Typescript project file compiler options for the bundle. The options currently supported are:
 
 * "outDir": Relative directory to output bundle
 * "declaration": Controls the output of the bundle declaration d.ts file
-* "sourceMap": Controls the output of the bundle source map js.map file 
+* "sourceMap": Controls the output of the bundle source map js.map file
+* "removeComments": Controls the output of emitted comments 
 
 ## Sample Typescript Project Config File
 The following is a sample tsconfig.json showing the "bundles" property:
