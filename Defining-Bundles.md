@@ -77,6 +77,10 @@ The following is a sample tsconfig.json showing the "bundles" property:
             "config": {
               "type": "object",
               "properties": {
+                "minify": {
+                  "Description": "Controls minification of output bundle"
+                  "type": "boolean"
+                }
                 "outDir": {
                   "Description": "Relative directory to output bundle"
                   "type": "string"
