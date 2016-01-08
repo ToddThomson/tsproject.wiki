@@ -9,6 +9,7 @@ An array of Typescript source files which may include glob patterns.
 ## Bundle Config
 The bundle config object is used to override the Typescript project file compiler options for the bundle. The options currently supported are:
 
+* "minify": Controls minification of bundle
 * "outDir": Relative directory to output bundle
 * "declaration": Controls the output of the bundle declaration d.ts file
 * "sourceMap": Controls the output of the bundle source map js.map file
