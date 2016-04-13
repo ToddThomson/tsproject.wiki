@@ -1,5 +1,5 @@
 #TsProject
-> A Typescript compiler supporting bundling of Typescript ES6 external modules into single file javascript components. TsProject provides cache optimized, incremental project builds and supports Typescript 1.7. 
+> A Typescript compiler supporting bundling of Typescript ES6 external modules into single file javascript components. TsProject provides cache optimized, incremental project builds and supports Typescript 1.8.x 
 
 ## Why TsProject?
 Today's javascript developers need the ability to package and organize production code using modules (AMD, Common JS for ES5). Developers using Typescript, who want to use ES6 features transpiled to ES5 are faced with a problem - each external module is compiled to an individual javascript file.
