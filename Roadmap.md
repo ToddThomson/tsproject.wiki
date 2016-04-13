@@ -1,20 +1,13 @@
-## TsProject Release 1.2.0
+## TsProject Release 1.2.2
 
-The next release of TsProject will focus on new features and fixes to reported issues. The main features to be added are:
+The next release of TsProject will focus on fixes to reported issues.
 
-* Support for Typescript 1.8.x
-
-## TsProject Release 1.1.0 (Current)
+## TsProject Release 1.2.1 (Current)
 
 The current release of TsProject features:
 
-* Support for Typescript 1.7.x
-* Incremental compilation by supporting the tsconfig.json "watch" compiler option
+* Support for Typescript 1.8.x
 
 ## New Features
 
 Please open an issue for new features or additional requirements that you need to help with building your Typescript project.
-
-## TsProject Release 1.0.0
-
-TsProject 1.0 fully supports Typescript 1.6.
