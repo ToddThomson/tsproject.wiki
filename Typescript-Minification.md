@@ -1,1 +1,2 @@
-Placeholder
+# Typescript Minification
+TsProject supports minification and whitespace removal of Typescript source files. This feature utilizes the Typescript's internal types to shorten identifiers. This is an advantage over using a Javascript minifier from within your projects build pipeline. 
