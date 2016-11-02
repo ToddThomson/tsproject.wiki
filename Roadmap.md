@@ -1,7 +1,7 @@
-## TsProject Release 2.0.1
+## TsProject Release 2.0.2
 The next release of TsProject will focus on fixes to reported issues.
 
-## TsProject Release 2.0.0 (Current)
+## TsProject Release 2.0.1 (Current)
 The details for this release can be found in TsProject Releases.
 
 ## New Features
